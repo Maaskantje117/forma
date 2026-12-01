@@ -1,0 +1,23 @@
+node_modules/
+dist/
+artifacts/
+playwright-report/
+test-results/
+tests/screenshots/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary files and local editor/system metadata
+*.tmp
+*.temp
+*.swp
+*.swo
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
